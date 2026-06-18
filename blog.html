@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Journal — Meridian Studio</title>
+<meta name="description" content="Writing on craft, design process, and the small decisions behind the work." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..700,30..100&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-label"></div>
+
+<!-- ===== Nav ===== -->
+<nav class="nav">
+  <a href="index.html" class="logo">Meridian<em>*</em></a>
+  <div class="center">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#studio">Studio</a>
+    <a href="blog.html" class="active">Journal</a>
+  </div>
+  <div class="right">
+    <span class="dot"></span>
+    <span data-clock>00:00:00 LIS</span>
+    <a href="index.html#contact" data-magnetic>Get in touch →</a>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="blog-hero">
+  <div class="hero-meta">
+    <span>[Journal] · Vol. 04</span>
+    <span class="center">Updated weekly</span>
+    <span class="right">28 essays · 6 interviews</span>
+  </div>
+  <div class="blog-hero-grid">
+    <h1 class="display">
+      <span class="line"><span>Notes from</span></span>
+      <span class="line"><span><em>the studio</em><span style="color:var(--tangerine);">.</span></span></span>
+    </h1>
+    <p>
+      Process diaries, reading lists, half-finished thoughts, and the occasional interview with people whose work we admire. Edited slowly, published when ready.
+    </p>
+  </div>
+</header>
+
+<!-- ===== Featured ===== -->
+<a href="#" class="featured-post reveal" data-cursor="read">
+  <span class="badge">Featured</span>
+  <div class="cover">
+    <img src="https://images.unsplash.com/photo-1499914485622-a88fac536970?w=1200&q=80" alt="On Restraint essay" />
+  </div>
+  <div class="body">
+    <div class="meta">
+      <span class="cat">Essay</span>
+      <span>14 min read</span>
+      <span>March 18, 2026</span>
+    </div>
+    <h2>On <em>restraint</em>, or, the design choices we didn't make.</h2>
+    <p class="excerpt">The most considered work is almost always defined by what's been left out. A six-month retrospective on Lumen, our rebrand for an optics studio in Porto — and what we threw away to find it.</p>
+    <div class="author">
+      <span class="avatar"></span>
+      <span>Adelina Costa — Founding Partner, Brand</span>
+    </div>
+  </div>
+</a>
+
+<!-- ===== Filters ===== -->
+<div class="filters reveal">
+  <span class="filter-label">Filter by</span>
+  <button class="filter-chip active" data-filter="all"><span>All / 28</span></button>
+  <button class="filter-chip" data-filter="essay"><span>Essays</span></button>
+  <button class="filter-chip" data-filter="process"><span>Process</span></button>
+  <button class="filter-chip" data-filter="interview"><span>Interviews</span></button>
+  <button class="filter-chip" data-filter="reading"><span>Reading List</span></button>
+  <button class="filter-chip" data-filter="studio"><span>Studio Diary</span></button>
+</div>
+
+<!-- ===== Posts ===== -->
+<div class="posts">
+
+  <a href="#" class="post-row reveal" data-cat="process" data-cursor="read">
+    <span class="date">Mar 04 · 2026</span>
+    <span class="post-cat">Process</span>
+    <h3>Designing a typeface in <em>thirty-one</em> days (and why we wouldn't again).</h3>
+    <span class="read">9 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="interview" data-cursor="read">
+    <span class="date">Feb 21 · 2026</span>
+    <span class="post-cat">Interview</span>
+    <h3>A conversation with <em>Yuki Mori</em> on patience, ink, and printing slowly.</h3>
+    <span class="read">22 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="essay" data-cursor="read">
+    <span class="date">Feb 09 · 2026</span>
+    <span class="post-cat">Essay</span>
+    <h3>The web is a <em>place</em>, not a product — toward a slower internet.</h3>
+    <span class="read">12 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="reading" data-cursor="read">
+    <span class="date">Jan 28 · 2026</span>
+    <span class="post-cat">Reading</span>
+    <h3>Twelve books that shaped how we <em>think about systems</em> this year.</h3>
+    <span class="read">5 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="studio" data-cursor="read">
+    <span class="date">Jan 12 · 2026</span>
+    <span class="post-cat">Studio</span>
+    <h3>We moved <em>three blocks east</em>. Notes on a new home for the studio.</h3>
+    <span class="read">7 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="process" data-cursor="read">
+    <span class="date">Dec 19 · 2025</span>
+    <span class="post-cat">Process</span>
+    <h3>A complete walkthrough of the <em>Halcyon design system</em>, in public.</h3>
+    <span class="read">28 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="essay" data-cursor="read">
+    <span class="date">Dec 02 · 2025</span>
+    <span class="post-cat">Essay</span>
+    <h3>Against the <em>case-study format</em> — a quiet manifesto for portfolios.</h3>
+    <span class="read">8 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="interview" data-cursor="read">
+    <span class="date">Nov 14 · 2025</span>
+    <span class="post-cat">Interview</span>
+    <h3><em>Sara Klein</em> on art direction in the age of infinite reference.</h3>
+    <span class="read">19 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="reading" data-cursor="read">
+    <span class="date">Oct 30 · 2025</span>
+    <span class="post-cat">Reading</span>
+    <h3>October's <em>internet folder</em> — 27 links worth your attention.</h3>
+    <span class="read">4 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+  <a href="#" class="post-row reveal" data-cat="studio" data-cursor="read">
+    <span class="date">Oct 08 · 2025</span>
+    <span class="post-cat">Studio</span>
+    <h3>How we <em>price independent work</em> — an honest breakdown.</h3>
+    <span class="read">15 min</span>
+    <span class="post-arrow">↗</span>
+  </a>
+
+</div>
+
+<!-- ===== Newsletter ===== -->
+<section class="newsletter reveal">
+  <div>
+    <h3>A letter, <em>once a month</em>. No more, no less.</h3>
+    <p style="margin-top:18px; font-family:var(--serif); font-style:italic; font-size:17px; color:rgba(241,236,225,.6); max-width:380px; line-height:1.5;">
+      New essays, the occasional behind-the-scenes look, and a small reading list. 4,200 readers — mostly designers, founders, and the curious.
+    </p>
+  </div>
+  <div>
+    <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+      <input type="email" placeholder="your@inbox.com" required />
+      <button type="submit">Subscribe</button>
+    </form>
+    <p>No spam. Unsubscribe in one click.</p>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">Meridian<em>*</em><br/>Studio.</div>
+      <p style="margin-top:24px; font-family:var(--mono); font-size:12px; color:rgba(241,236,225,.5); max-width:320px; line-height:1.6;">A small independent studio working across brand, product, and editorial design from Lisbon &amp; New York.</p>
+    </div>
+    <div>
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#studio">About</a></li>
+        <li><a href="blog.html">Journal</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <ul>
+        <li><a href="#">Instagram, ↗</a></li>
+        <li><a href="#">Are.na, ↗</a></li>
+        <li><a href="#">Read.cv, ↗</a></li>
+        <li><a href="#">LinkedIn, ↗</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Studios</h4>
+      <ul>
+        <li><a href="#">Rua da Boavista, Lisbon</a></li>
+        <li><a href="#">42 Greene St, New York</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#cfa7aaa3a3a08fa2aabda6aba6aea1e1bcbbbaaba6a0"><span class="__cf_email__" data-cfemail="2c44494040436c41495e4548454d42025f5859484543">[email&#160;protected]</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© Meridian Studio, MMXXVI</span>
+    <span class="center">All rights, none reserved</span>
+    <span class="right">Crafted with restraint, in Lisbon</span>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
